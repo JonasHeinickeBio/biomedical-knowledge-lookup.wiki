@@ -1,0 +1,1 @@
+Generated from [`docs/`](https://github.com/JonasHeinickeBio/biomedical-knowledge-lookup/tree/main/docs) in the repository. [Report a problem](https://github.com/JonasHeinickeBio/biomedical-knowledge-lookup/issues) · [Read the same docs on GitBook](https://github.com/JonasHeinickeBio/biomedical-knowledge-lookup#documentation)
